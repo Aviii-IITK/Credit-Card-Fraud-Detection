@@ -6,7 +6,7 @@ A faithful re-implementation of the **methodology** of
 > methodology for credit card fraud detection with a deep learning architecture.*
 > Information Sciences, 557, 302–316.
 
-Built for a course presentation. The slide deck is `HOBA_replication.pptx`.
+Built for a course presentation. The slide deck is `Credit_Card_Fraud_Detection.pptx`.
 
 ---
 
@@ -44,7 +44,7 @@ which is the point of a methodology replication.
 | `finalize.py` | Merges runs → `results_tables.md` + `fig6_roc.png` |
 | `results_tables.md` | Tables 3, 5a, 5b (markdown) |
 | `fig6_roc.png` | Fig. 6 replicated (ROC curves, HOBA vs RFM) |
-| `HOBA_replication.pptx` | Presentation deck |
+| `Credit_Card_Fraud_Detection.pptx` | Presentation deck |
 
 ## How to run
 
@@ -88,4 +88,4 @@ python finalize.py                 # -> results_tables.md, fig6_roc.png
 * **Caveat:** CNN under-performed here (AUC 0.93), sensitive to how the
   recent-transaction feature matrix is built and to the CPU training budget.
 
-See `results_tables.md` for the full Tables 3 / 5a / 5b.
+See `results_tables_1.md` for the full Tables 3 / 5a / 5b.
